@@ -1,0 +1,17 @@
+# SYSADMIN ASSISTANT — Dependencias
+# Instalar con: pip install -r requirements.txt
+
+# Interfaz gráfica moderna
+customtkinter>=5.2.0
+
+# Monitoreo del sistema
+psutil>=5.9.0
+
+# Programación de tareas
+schedule>=1.2.0
+
+# Generación de reportes PDF (opcional pero recomendado)
+reportlab>=4.0.0
+
+# Pillow para soporte de imágenes en customtkinter
+Pillow>=10.0.0
